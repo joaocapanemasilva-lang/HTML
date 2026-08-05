@@ -1,0 +1,201 @@
+📂 meu-projeto/
+├── 📄 index.html
+└── 📂 css/
+    └── 📄 style.css
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Desenvolvimento Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Guia de Desenvolvimento Web</h1>
+        <p>Aprenda sobre ambientes, arquivos e tags essenciais.</p>
+    </header>
+
+    <main class="container">
+        
+        <!-- Seção 1: Ambientes de Desenvolvimento -->
+        <section class="card">
+            <h2>💻 1. Ambientes de Desenvolvimento</h2>
+            <p>O ambiente de desenvolvimento é o ecossistema onde o código é escrito, testado e depurado antes de ir para o ar.</p>
+            <ul>
+                <li><strong>Editor de Código (IDE):</strong> VS Code, Sublime Text ou WebStorm.</li>
+                <li><strong>Navegadores:</strong> Google Chrome ou Firefox (essenciais para testar o código).</li>
+                <li><strong>Extensões Úteis:</strong> Live Server (para atualizar a página automaticamente).</li>
+            </ul>
+        </section>
+
+        <!-- Seção 2: Estrutura de Arquivos -->
+        <section class="card">
+            <h2>📁 2. Estrutura de Arquivos</h2>
+            <p>Manter a organização dos arquivos facilita a manutenção e o escalonamento do projeto.</p>
+            <div class="code-box">
+                <pre>
+📂 projeto/
+├── 📄 index.html (Página principal)
+├── 📂 css/
+│   └── 📄 style.css (Estilos)
+└── 📂 assets/ (Imagens e ícones)
+                </pre>
+            </div>
+        </section>
+
+        <!-- Seção 3: Tags HTML Essenciais -->
+        <section class="card">
+            <h2>🏷️ 3. Tags HTML Semânticas</h2>
+            <p>As tags semânticas ajudam os motores de busca (como o Google) a entender a estrutura do seu site.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Função</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>&lt;header&gt;</code></td>
+                        <td>Cabeçalho da página ou de uma seção.</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;main&gt;</code></td>
+                        <td>Conteúdo principal e único da página.</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;section&gt;</code></td>
+                        <td>Agrupa conteúdos relacionados por tema.</td>
+                    </tr>/* Reset de estilos básicos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #2c3e50;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    margin-bottom: 0.5rem;
+    font-size: 2.2rem;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #bdc3c7;
+}
+
+/* Container Principal */
+.container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Cards de Conteúdo */
+.card {
+    background: #fff;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 0.5rem;
+}
+
+.card p {
+    margin-bottom: 1rem;
+}
+
+/* Listas */
+ul {
+    list-style-position: inside;
+    margin-left: 0.5rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+/* Caixa de Código (Estrutura de arquivos) */
+.code-box {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    padding: 1rem;
+    border-radius: 6px;
+    font-family: 'Courier New', Courier, monospace;
+    overflow-x: auto;
+}
+
+/* Tabela de Tags */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th, td {
+    text-align: left;
+    padding: 0.75rem;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #f8f9fa;
+    color: #2c3e50;
+}
+
+code {
+    background-color: #e8ecef;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    color: #e83e8c;
+    font-family: monospace;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #2c3e50;
+    color: #bdc3c7;
+    font-size: 0.9rem;
+    margin-top: 3rem;
+}
+
+                    <tr>
+                        <td><code>&lt;footer&gt;</code></td>
+                        <td>Rodapé com informações de direitos autorais ou contato.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Guia Dev - Criado com HTML e CSS Semântico.</p>
+    </footer>
+
+</body>
+</html>
